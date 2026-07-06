@@ -1,0 +1,1 @@
+# Solo se requiere la librería estándar de Python 3.x (Tkinter ya viene integrado)
